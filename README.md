@@ -14,10 +14,6 @@ Scroll-reveal animations. Zero JS by default through native CSS scroll-driven an
 **[astro-tooltip](https://github.com/NicoPicotto/astro-tooltip)** [![npm](https://img.shields.io/npm/v/astro-tooltip?style=flat-square&label=npm&color=8a5a3c)](https://www.npmjs.com/package/astro-tooltip)<br>
 Tooltips and popovers with no runtime JS at all, just CSS anchor positioning and the Popover API. [Docs and demo](https://astro-tooltip.nicopicotto.dev/)
 
-```sh
-npx astro add astro-reveal astro-tooltip
-```
-
 ## Things I built because I wanted them to exist
 
 - 📻 **[radio-ai](https://github.com/NicoPicotto/radio-ai)**: a 24/7 online radio station hosted by Dora and Cacho, a gossipy small-town couple who are entirely AI-generated. Dora doesn't know.
